@@ -1,0 +1,12 @@
+1. Start with HTTPS (use the tls filter)
+2. Ethernet can be found on every packet, thats not an issue
+3. Follow the TCP stream and show that its encrypted in HTTPS
+4. for TCP make sure to use the filter tcp.flags.syn == 1 && tcp.flags.ack == 0
+   This will show all packets only having SYN, use that for SYN flodding eg
+
+5. for UDP just search for UDP
+6. IP also exists in all of them
+7. for ARP apply arp filter and open any packet and show that
+8. SMTP either show from ahan doc or:
+   telnet sandbox.smtp.mailtrap.io 587
+   
